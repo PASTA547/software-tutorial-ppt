@@ -1,0 +1,9 @@
+_qa/
+*.tmp
+local_template.pptx
+*环地*
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

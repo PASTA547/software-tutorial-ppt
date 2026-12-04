@@ -1,0 +1,56 @@
+{
+  "deck_meta": {
+    "title": "Export a public worksheet as PDF",
+    "subtitle": "A five-slide example for the tutorial builder",
+    "footer_text": "Worksheet export practice",
+    "language": "en-US",
+    "highlight_terms": ["File", "Export", "Format", "PDF", "Export PDF"]
+  },
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Export a public worksheet as PDF",
+      "meta": "Practice with a synthetic interface"
+    },
+    {
+      "kind": "overview",
+      "title": "What you will export",
+      "image": "demo_final_result.png",
+      "bullets": [
+        "Export the active worksheet as a one-page PDF.",
+        "Save the PDF as weekly_totals.pdf.",
+        "Open the exported file and compare its title and totals with the worksheet."
+      ],
+      "tip": "Both images in this example are synthetic and demonstrate deck layout."
+    },
+    {
+      "kind": "divider",
+      "number": "01",
+      "title": "Export the worksheet",
+      "objectives": ["Choose PDF and confirm the export location."]
+    },
+    {
+      "kind": "step",
+      "step_id": "S01",
+      "title": "Choose PDF and export the active sheet",
+      "image": "demo_step_01.png",
+      "steps": [
+        "Open File > Export to show the Export worksheet dialog.",
+        "① Open Format and select PDF.",
+        "② In File name, type weekly_totals.pdf. Leave Scope set to Active sheet.",
+        "③ Click Export PDF. Open weekly_totals.pdf from the practice folder."
+      ],
+      "tip": "In the PDF viewer, check that the page count is 1."
+    },
+    {
+      "kind": "closing",
+      "title": "Check the exported PDF",
+      "image": "demo_final_result.png",
+      "items": [
+        "Confirm that weekly_totals.pdf opens and contains a single page.",
+        "Check the worksheet title and the three category totals.",
+        "Keep the editable worksheet alongside the exported file."
+      ]
+    }
+  ]
+}
